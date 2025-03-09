@@ -10,6 +10,4 @@ This project focuses on analyzing global **E-waste (electronic waste)** data, ai
 - [Work Progress Log](./Work-Progress-Log)
 - [Sketches & Ideation](./Sketches-Ideation)
 - [Design Iterations](./Design-Iterations)
-- [Key Decisions](./Key-Decisions)
-- [Data Insights & Visualizations](./Data-Insights-Visualizations)
 - [References & Resources](./References-Resources)
