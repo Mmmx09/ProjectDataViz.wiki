@@ -2,7 +2,7 @@
 
 ## Project Overview
 This project focuses on analyzing global **E-waste (electronic waste)** data, aiming to:
-- Study trends and key factors influencing e-waste production.
+- The environmental impact of e-waste is studied from the aspects of recycling, transportation mode, carbon footprint and so on.
 - Develop interactive **D3.js** visualizations for enhanced data understanding.
 - Provide insights for sustainable e-waste management.
 
