@@ -1,6 +1,6 @@
 # Work Progress Log
 
-## 🚀 Progress Updates
+##  Progress Updates
 | Date       | Task                                   | Responsible |
 |------------|----------------------------------------|-------------|
 | 2025-02-24 | Identify visual topics and data sets      | Minmin, Sirine, Tianjin      |
@@ -11,6 +11,6 @@
 | 2025-03-05 | Integrate data presentation files and upload them to GitHub    | Minmin      |
 | 2025-03-09 | Complete wiki production      | Minmin, Sirine, Tianjin    |
 
-## ✅ Next Steps:
+##  Next Steps:
 - Learn how to use **D3.js to complete data visualizations**.
 - Refine the three parts of data visualization.
