@@ -11,7 +11,7 @@
 | 2025-03-05 | Integrate data presentation files and upload them to GitHub    | Minmin      |
 | 2025-03-09 | Complete wiki production      | Minmin, Sirine, Tianjin    |
 | 2025-03-10 | Complete ReadMe      | Sirine    |
-
+| 2025-03-13 |   Complete the data exploration   | Minmin, Sirine, Tianjin    |
 
 ##  Next Steps:
 - Learn how to use **D3.js to complete data visualizations**.
