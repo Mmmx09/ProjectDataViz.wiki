@@ -14,6 +14,8 @@
 | 2025-03-13 | Complete the data exploration   | Minmin, Sirine, Tianjin    |
 | 2025-03-16 | Complete all content and framework of HTML except D3.js      | Minmin    |
 | 2025-03-17 | Complete the CSS of all content and framework of HTML except D3.js      | Minmin    |
+| 2025-03-21 | Carbon footprint trend by region (D3.js)      | Tianjin    |
+| 2025-03-22 | Global generation and recycling rate map (D3.js)      | Minmin    |
 
 ##  Next Steps:
 - Learn how to use **D3.js to complete data visualizations**.
