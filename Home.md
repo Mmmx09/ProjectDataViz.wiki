@@ -1,6 +1,6 @@
 # E-Waste data visualization
 
-Here is our project brochure, where you can learn more about the project details.
+Here is our project brochure, where you can learn more about the details.
 
 ## Project Overview
 This project focuses on analyzing global **E-waste (electronic waste)** data, aiming to:
@@ -13,3 +13,4 @@ This project focuses on analyzing global **E-waste (electronic waste)** data, ai
 - [Sketches & Ideation](./Sketches-Ideation)
 - [Design Iterations](./Design-Iterations)
 - [References & Resources](./References-Resources)
+- [Web page overview](./Web page overview)
