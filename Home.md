@@ -13,4 +13,4 @@ This project focuses on analyzing global **E-waste (electronic waste)** data, ai
 - [Sketches & Ideation](./Sketches-Ideation)
 - [Design Iterations](./Design-Iterations)
 - [References & Resources](./References-Resources)
-- [Web page overview](./Web page overview)
+- [Web page overview](./Web-page-overview)
