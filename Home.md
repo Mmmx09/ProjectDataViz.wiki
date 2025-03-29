@@ -9,8 +9,9 @@ This project focuses on analyzing global **E-waste (electronic waste)** data, ai
 - Provide insights for sustainable e-waste management.
 
 ## 📌 Table of Contents
+- [Web page overview](./Web-page-overview)
 - [Work Progress Log](./Work-Progress-Log)
 - [Sketches & Ideation](./Sketches-Ideation)
 - [Design Iterations](./Design-Iterations)
 - [References & Resources](./References-Resources)
-- [Web page overview](./Web-page-overview)
+
