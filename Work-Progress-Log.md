@@ -18,7 +18,6 @@
 | 2025-03-22 | Global generation and recycling rate map (D3.js)      | Minmin    |
 | 2025-03-23 | Global generation trend chart (D3.js)      | Minmin    |
 | 2025-03-24 | Toxic component category (D3.js)      | Tianjin    |
-| 2025-03-24 | Trend of recycling price by each category (D3.js)      | Sirine    |
 | 2025-03-24 | Add the picture of related works      | Sirine    |
 | 2025-03-25 | Merge all code, modify it, and add chart description      | Minmin   |
 | 2025-03-26 | Add the detailed data tables of each chart       | Minmin    |
