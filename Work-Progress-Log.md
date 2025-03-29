@@ -20,10 +20,16 @@
 | 2025-03-24 | Toxic component category (D3.js)      | Tianjin    |
 | 2025-03-24 | Trend of recycling price by each category (D3.js)      | Sirine    |
 | 2025-03-24 | Add the picture of related works      | Sirine    |
-| 2025-03-25 | Merge all code and modify it and add chart description      | Minmin   |
+| 2025-03-25 | Merge all code, modify it, and add chart description      | Minmin   |
 | 2025-03-26 | Add the detailed data tables of each chart       | Minmin    |
+| 2025-03-26 | Add the Sankey chart (D3.js)     | Sirine    |
+| 2025-03-26 | Modify the Sankey chart (D3.js) and add the description    | Minmin    |
 | 2025-03-26 | Finish our readme      | Minmin    |
 | 2025-03-26 | Complete the navigation bars of our web   | Sirine    |
+| 2025-03-26 | Add about us  | Sirine    |
+| 2025-03-28 | Complete our web's sketches  | Tianjin    |
+| 2025-03-28 | Add our web overview  | Minmin    |
+| 2025-03-28 | Write a website guide and an introduction to the joining documents  | Minmin    |
 
 ##  Next Steps:
 - Learn how to use **D3.js to complete data visualizations**.
