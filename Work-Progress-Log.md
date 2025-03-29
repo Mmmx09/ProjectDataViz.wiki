@@ -22,7 +22,7 @@
 | 2025-03-25 | Merge all code, modify it, and add chart description      | Minmin   |
 | 2025-03-26 | Add the detailed data tables of each chart       | Minmin    |
 | 2025-03-26 | Add the Sankey chart (D3.js)     | Sirine    |
-| 2025-03-26 | Modify the Sankey chart (D3.js) and add the description    | Minmin    |
+| 2025-03-26 | Modify the Sankey chart (D3.js) and add the description    | Minmin  Sirine  |
 | 2025-03-26 | Finish our readme      | Minmin    |
 | 2025-03-26 | Complete the navigation bars of our web   | Sirine    |
 | 2025-03-26 | Add about us  | Sirine    |
