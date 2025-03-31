@@ -30,4 +30,5 @@
 | 2025-03-28 | Add our web overview  | Minmin    |
 | 2025-03-28 | Write a website guide and an introduction to the joining documents  | Minmin    |
 | 2025-03-30 | Add scoping document | Minmin    |
+| 2025-03-30 |made the design iteration  | Sirine    |
 
