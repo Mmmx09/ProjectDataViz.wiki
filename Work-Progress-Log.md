@@ -25,10 +25,12 @@
 | 2025-03-26 | Modify the Sankey chart (D3.js) and add the description    | Minmin  Sirine  |
 | 2025-03-26 | Finish our readme      | Minmin    |
 | 2025-03-26 | Complete the navigation bars of our web   | Sirine    |
+| 2025-03-26 | Created the back-to-top button  | Sirine    |
 | 2025-03-26 | Add about us  | Sirine    |
 | 2025-03-28 | Complete our web's sketches  | Tianjin    |
 | 2025-03-28 | Add our web overview  | Minmin    |
 | 2025-03-28 | Write a website guide and an introduction to the joining documents  | Minmin    |
 | 2025-03-30 | Add scoping document | Minmin    |
 | 2025-03-30 |made the design iteration  | Sirine    |
+
 
